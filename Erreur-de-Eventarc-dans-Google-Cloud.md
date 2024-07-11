@@ -18,6 +18,5 @@ Cherchez : "Eventarc Service Agent" et cliquez sur l'édition (crayon)
 
 Veillez a ajouter les rôles : 
 
-![CleanShot 2024-07-11 at 17 24 10](https://github.com/bynicodevelop/seo-ai/assets/32275195/e14e62cf-5fe4-4305-9527-a2326fb70ae8)
-
+![CleanShot 2024-07-11 at 17 24 10](https://github.com/bynicodevelop/seo-ai/assets/32275195/a9997d35-647c-4db6-a9a2-24144512cb5a)
 
